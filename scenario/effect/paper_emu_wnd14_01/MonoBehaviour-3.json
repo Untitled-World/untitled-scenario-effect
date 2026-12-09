@@ -1,0 +1,25 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -5124246188385277497
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 3950871539441679665
+  },
+  "m_Name": "",
+  "stopBehaviour": 1,
+  "finishBehaviour": 0,
+  "playOnEnable": 1,
+  "mainAnimator": {
+    "m_FileID": 0,
+    "m_PathID": 7757576353192946140
+  },
+  "dependAnimators": [],
+  "timelineDirector": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "unloadResourceOnDestroy": 0
+}
